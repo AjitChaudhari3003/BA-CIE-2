@@ -1,0 +1,126 @@
+Q.1 HR Analytics – Employee Attendance Analysis
+Dataset
+Employee	Working Days	Present Days
+Amit	26	24
+Sneha	26	22
+Rahul	26	26
+Priya	26	20
+Karan	26	23
+Neha	26	25
+
+Assume:
+- Employee: A2:A7
+- Working Days: B2:B7
+- Present Days: C2:C7
+No.	Question	Excel Formula	Answer
+a	Calculate Amit's attendance percentage.	=C2/B2*100	92.31%
+b	Calculate average attendance percentage of all employees.	=AVERAGE(D2:D7)	89.10%
+c	Use IF to display Eligible if attendance is 75% or above; otherwise Not Eligible.	=IF(D2>=75,"Eligible","Not Eligible")	Eligible
+d	Count employees having attendance of 90% or above using COUNTIF.	=COUNTIF(D2:D7,">=90")	3
+e	Find second-lowest number of present days using SMALL.	=SMALL(C2:C7,2)	22
+
+Attendance Output
+Employee	Attendance %	Eligibility
+Amit	92.31%	Eligible
+Sneha	84.62%	Eligible
+Rahul	100%	Eligible
+Priya	76.92%	Eligible
+Karan	88.46%	Eligible
+Neha	96.15%	Eligible
+
+Note: Enter =C2/B2*100 in D2 and drag down to D7.
+Q.2 Statistical Analysis – Customer Satisfaction Ratings
+Dataset
+
+Enter the following ratings in cells A2:A8:
+Rating
+8
+7
+9
+8
+6
+10
+8
+
+No.	Question	Excel Formula	Answer
+a	Calculate median rating using MEDIAN.	=MEDIAN(A2:A8)	8
+b	Find most frequently occurring rating using MODE.SNGL.	=MODE.SNGL(A2:A8)	8
+c	Find second-highest rating using LARGE.	=LARGE(A2:A8,2)	9
+d	Find second-lowest rating using SMALL.	=SMALL(A2:A8,2)	7
+e	Calculate standard deviation using STDEV.S.	=STDEV.S(A2:A8)	1.25
+
+Q.3 Date Functions – Employee Service Record
+Dataset
+Employee	Date of Joining
+Amit	15-06-2020
+Sneha	10-01-2022
+Rahul	20-08-2019
+Priya	05-03-2023
+Karan	12-11-2021
+
+Assume Employee = A2:A6 and Date of Joining = B2:B6.
+No.	Question	Excel Formula	Answer
+a	Extract year of joining of Amit using YEAR.	=YEAR(B2)	2020
+b	Extract month of joining of Sneha using MONTH.	=MONTH(B3)	1 (January)
+c	Extract day of joining of Rahul using DAY.	=DAY(B4)	20
+d	Calculate Amit's completed years of service using DATEDIF and TODAY.	=DATEDIF(B2,TODAY(),"Y")	6 years*
+e	Display current date using TODAY.	=TODAY()	01-12-2026
+
+The service years and current date are based on 1 December 2026. Excel updates TODAY automatically.
+Q.4 Data Cleaning – Employee Database
+Dataset
+EmployeeID	EmployeeName	Department
+E101	amitpatil	HR
+E102	SNEHASHARMA	Finance
+E103	rahulkumar	Sales
+E101	amitpatil	HR
+E104	PRIYAJOSHI	Marketing
+
+Assume:
+- Employee ID: A2:A6
+- Employee Name: B2:B6
+- Department: C2:C6
+No.	Question	Excel Formula / Steps	Answer
+a	Use TRIM to remove unnecessary spaces from employee names.	=TRIM(B2)	amitpatil
+b	Use PROPER to convert employee names into proper case.	=PROPER(B2)	Amitpatil
+c	Use UPPER to convert employee names into uppercase.	=UPPER(B2)	AMITPATIL
+d	Apply Remove Duplicates to remove repeated employee record.	Data → Remove Duplicates	4 unique records
+e	Apply Filter to display only employees belonging to HR department.	Data → Filter → Select HR	Amit and Amit (before removing duplicates)
+
+After Remove Duplicates
+EmployeeID	EmployeeName	Department
+E101	amitpatil	HR
+E102	SNEHASHARMA	Finance
+E103	rahulkumar	Sales
+E104	PRIYAJOSHI	Marketing
+
+Q.5 Customer Purchase Analysis – Pie Chart and Interpretation
+Dataset
+Customer	Purchase Value (₹)
+A	40000
+B	60000
+C	30000
+D	50000
+E	20000
+
+Assume Customer = A2:A6 and Purchase Value = B2:B6.
+No.	Question	Excel Formula / Steps	Answer
+a	Create a Pie Chart to represent customer-wise purchase values.	Select A1:B6 → Insert → Pie Chart → 2-D Pie	Pie Chart
+b	Display percentage labels on the Pie Chart.	Chart Elements (+) → Data Labels → More Options → Percentage	Percentage labels
+c	Add an appropriate chart title.	Customer-wise Purchase Analysis	Chart Title
+d	Calculate Customer B's percentage contribution to total purchases.	=B3/SUM(B2:B6)*100	30%
+e	Identify customer with lowest purchase value and interpret the result.	=MIN(B2:B6)	Customer E – ₹20,000
+
+Customer Purchase Percentage
+Customer	Purchase Value (₹)	Contribution
+A	40000	20%
+B	60000	30%
+C	30000	15%
+D	50000	25%
+E	20000	10%
+Total	200000	100%
+
+Interpretation: Customer E has the lowest purchase value of ₹20,000 and contributes only 10% to total purchases.
+
+
+UPPER	Converts text to uppercase
