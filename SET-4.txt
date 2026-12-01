@@ -1,0 +1,138 @@
+Q.1 Financial Analytics – Department-wise Expenditure
+Dataset
+Department	Expense Type	Amount (₹)
+HR	Salary	80000
+Finance	Salary	90000
+Marketing	Advertising	40000
+HR	Training	15000
+Marketing	Advertising	60000
+Finance	Administration	20000
+HR	Salary	75000
+
+Assume:
+- Department: A2:A8
+- Expense Type: B2:B8
+- Amount: C2:C8
+No.	Question	Excel Formula	Answer
+a	Calculate total expenditure using SUM.	=SUM(C2:C8)	₹3,80,000
+b	Calculate total HR expenditure using SUMIF.	=SUMIF(A2:A8,"HR",C2:C8)	₹1,70,000
+c	Calculate total advertising expenditure using SUMIF.	=SUMIF(B2:B8,"Advertising",C2:C8)	₹1,00,000
+d	Count Finance department records using COUNTIF.	=COUNTIF(A2:A8,"Finance")	2
+e	Calculate average HR expenditure using AVERAGEIF.	=AVERAGEIF(A2:A8,"HR",C2:C8)	₹56,666.67
+
+Q.2 Sales Analytics – Region-wise and Product-wise Sales
+Dataset
+Salesperson	Region	Product	Sales (₹)
+Amit	West	Laptop	60000
+Sneha	East	Mobile	40000
+Rahul	West	Mobile	50000
+Priya	North	Laptop	70000
+Karan	East	Laptop	55000
+Neha	West	Laptop	80000
+Rohan	North	Mobile	45000
+
+Assume:
+- Salesperson: A2:A8
+- Region: B2:B8
+- Product: C2:C8
+- Sales: D2:D8
+No.	Question	Excel Formula	Answer
+a	Calculate total sales in West region using SUMIF.	=SUMIF(B2:B8,"West",D2:D8)	₹1,90,000
+b	Calculate total Laptop sales in West region using SUMIFS.	=SUMIFS(D2:D8,B2:B8,"West",C2:C8,"Laptop")	₹1,40,000
+c	Count Laptop sales records using COUNTIF.	=COUNTIF(C2:C8,"Laptop")	4
+d	Count West region Laptop sales records using COUNTIFS.	=COUNTIFS(B2:B8,"West",C2:C8,"Laptop")	2
+e	Calculate average sales value for Mobile products using AVERAGEIF.	=AVERAGEIF(C2:C8,"Mobile",D2:D8)	₹45,000
+
+Q.3 Data Management – Student Performance Records
+Dataset
+Student Name	Roll Number	Marks
+Amit	101	78
+Sneha	102	85
+Rahul	103	62
+Priya	104	91
+Karan	105	48
+
+Assume Marks are in C2:C6.
+No.	Question	Excel Formula / Steps	Answer
+a	Apply Data Validation to restrict marks between 0 and 100.	Data → Data Validation → Whole Number → Between → 0 and 100	Marks restricted
+b	Apply Conditional Formatting to highlight marks below 50.	Home → Conditional Formatting → Highlight Cells Rules → Less Than → 50	Karan (48) highlighted
+c	Sort student records in descending order of marks.	Data → Sort → Marks → Largest to Smallest	See below
+d	Apply Filter to display students scoring above 75.	Data → Filter → Marks → Number Filters → Greater Than → 75	See below
+e	Use COUNT to count numerical marks.	=COUNT(C2:C6)	5
+
+Descending Order Output
+Student Name	Roll Number	Marks
+Priya	104	91
+Sneha	102	85
+Amit	101	78
+Rahul	103	62
+Karan	105	48
+
+Filter Output (Above 75)
+Student Name	Roll Number	Marks
+Amit	101	78
+Sneha	102	85
+Priya	104	91
+
+Q.4 Financial Analytics – Department-wise Revenue Visualisation
+Dataset
+Department	Annual Revenue (₹)
+Marketing	500000
+Finance	350000
+HR	200000
+Operations	450000
+Sales	600000
+
+No.	Question	Answer / Steps
+a	Create a Bar Chart to represent department-wise annual revenue.	Select A1:B6 → Insert → Bar Chart → Clustered Bar
+b	Add a suitable chart title.	Department-wise Annual Revenue
+c	Display data labels on the Bar Chart.	Chart Elements (+) → Data Labels
+d	Add a legend and format the chart appropriately.	Chart Elements (+) → Legend → Choose suitable position
+e	Identify the department with highest revenue and interpret the result.	Sales – ₹6,00,000
+
+Interpretation: Sales department generates the highest annual revenue of ₹6,00,000, indicating its strong contribution to the organisation's total revenue.
+Q.5 Data Management – PivotTable Analysis
+Dataset
+Transaction ID	Product	Region	Sales (₹)
+T101	Laptop	Pune	50000
+T102	Mobile	Mumbai	30000
+T103	Laptop	Mumbai	60000
+T104	Tablet	Pune	20000
+T105	Mobile	Pune	40000
+T106	Tablet	Mumbai	25000
+T107	Laptop	Pune	45000
+
+No.	Question	Excel Steps / Answer
+a	Create a PivotTable showing total sales product-wise.	Insert → PivotTable → Product in Rows, Sales in Values (Sum)
+b	Display region-wise total sales using PivotTable.	Region in Rows, Sales in Values (Sum)
+c	Display average sales value product-wise using PivotTable.	Product in Rows, Sales in Values → Value Field Settings → Average
+d	Apply PivotTable filter to display Pune transactions only.	Region in Filters → Select Pune
+e	Identify product with highest total sales from PivotTable.	Laptop – ₹1,55,000
+
+(a) Product-wise Total Sales
+Product	Total Sales (₹)
+Laptop	155000
+Mobile	70000
+Tablet	45000
+Grand Total	270000
+
+(b) Region-wise Total Sales
+Region	Total Sales (₹)
+Pune	155000
+Mumbai	115000
+Grand Total	270000
+
+(c) Product-wise Average Sales
+Product	Average Sales (₹)
+Laptop	51666.67
+Mobile	35000
+Tablet	22500
+
+(d) Pune Region Transactions Only
+Transaction ID	Product	Region	Sales (₹)
+T101	Laptop	Pune	50000
+T104	Tablet	Pune	20000
+T105	Mobile	Pune	40000
+T107	Laptop	Pune	45000
+
+(e) Interpretation: Laptop has the highest total sales of ₹1,55,000, making it the best-selling product by revenue.
