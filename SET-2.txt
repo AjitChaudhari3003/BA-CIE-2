@@ -1,0 +1,111 @@
+Q.1 Sales and Profitability Analysis
+Dataset
+Month	Sales (₹)	Expenses (₹)
+January	80000	50000
+February	95000	60000
+March	110000	70000
+April	90000	55000
+May	120000	75000
+June	140000	85000
+
+Assume Sales = B2:B7 and Expenses = C2:C7.
+No.	Question	Excel Formula	Answer
+a	Calculate monthly profit by subtracting expenses from sales.	=B2-C2	30000 (January)
+b	Calculate total profit for all six months using SUM.	=SUM(D2:D7)	₹2,55,000
+c	Calculate profit margin percentage for January.	=D2/B2*100	37.5%
+d	Calculate percentage sales growth from January to February.	=(B3-B2)/B2*100	18.75%
+e	Identify second-highest monthly sales using LARGE.	=LARGE(B2:B7,2)	₹1,20,000
+
+Monthly Profit Output
+Month	Profit (₹)
+January	30000
+February	35000
+March	40000
+April	35000
+May	45000
+June	55000
+
+Q.2 Financial Analytics – Product Pricing and Discount
+Dataset
+Product	Cost Price (₹)	Selling Price (₹)	Discount
+A	1000	1400	10%
+B	2000	2500	5%
+C	1500	1300	8%
+D	3000	3600	10%
+E	800	1000	5%
+
+Assume Cost Price = B2:B6, Selling Price = C2:C6 and Discount = D2:D6.
+No.	Question	Excel Formula	Answer
+a	Calculate profit or loss amount for Product A.	=C2-B2	₹400 Profit
+b	Calculate profit percentage for Product B.	=(C3-B3)/B3*100	25%
+c	Calculate discount amount for Product C.	=C4*D4	₹104
+d	Calculate final selling price of Product D after discount.	=C5-(C5*D5)	₹3,240
+e	Calculate total cost price of all five products using SUM.	=SUM(B2:B6)	₹8,300
+
+Q.3 Text Functions – Customer Data Management
+Dataset
+CustomerID	CustomerName	City
+CUS101	AMITPATIL	Pune
+CUS102	snehasharma	Mumbai
+CUS103	RAHULKUMAR	Nashik
+CUS104	priyadeshmukh	Nagpur
+CUS105	NEHAJOSHI	Kolhapur
+
+Assume CustomerID = A2:A6 and CustomerName = B2:B6.
+No.	Question	Excel Formula	Answer (First Employee)
+a	Remove unnecessary spaces using TRIM.	=TRIM(B2)	AMITPATIL
+b	Convert customer name into proper case using PROPER.	=PROPER(B2)	Amitpatil
+c	Extract first three characters of CustomerID using LEFT.	=LEFT(A2,3)	CUS
+d	Extract last three characters of CustomerID using RIGHT.	=RIGHT(A2,3)	101
+e	Count characters in customer name using LEN.	=LEN(B2)	9
+
+Output of PROPER Function
+Original Name	Proper Case
+AMITPATIL	Amitpatil
+snehasharma	Snehasharma
+RAHULKUMAR	RahulKumar
+priyadeshmukh	Priyadeshmukh
+NEHAJOSHI	Nehajoshi
+
+Q.4 Operations Analytics – Production and Quality Analysis
+Dataset
+Day	Production Units	Defective Units
+Monday	500	10
+Tuesday	600	15
+Wednesday	550	12
+Thursday	700	20
+Friday	650	13
+
+Assume Production Units = B2:B6 and Defective Units = C2:C6.
+No.	Question	Excel Formula	Answer
+a	Calculate total production units using SUM.	=SUM(B2:B6)	3000
+b	Calculate total defective units using SUM.	=SUM(C2:C6)	70
+c	Calculate average daily production using AVERAGE.	=AVERAGE(B2:B6)	600
+d	Calculate defective percentage for Monday.	=C2/B2*100	2%
+e	Sort production data in descending order of production units.	Data → Sort → Largest to Smallest	See below
+
+Descending Order Output
+Day	Production Units	Defective Units
+Thursday	700	20
+Friday	650	13
+Tuesday	600	15
+Wednesday	550	12
+Monday	500	10
+
+Q.5 Monthly Revenue Visualisation
+Dataset
+Month	Revenue (₹)
+January	150000
+February	180000
+March	170000
+April	200000
+May	220000
+June	250000
+
+Assume Month = A2:A7 and Revenue = B2:B7.
+No.	Question	Answer / Steps
+a	Create a Column Chart to represent monthly revenue.	Select A1:B7 → Insert → Column Chart → Clustered Column
+b	Add a suitable chart title.	Monthly Revenue Analysis
+c	Create a Line Chart to show monthly revenue trend.	Select A1:B7 → Insert → Line Chart
+d	Add horizontal and vertical axis titles.	Horizontal: Month; Vertical: Revenue (₹)
+e	Identify the month with lowest revenue and interpret the trend.	January – ₹1,50,000
