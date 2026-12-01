@@ -1,0 +1,105 @@
+Q.1 Basic Excel Functions – Employee Salary Analysis
+Dataset
+Employee	Department	Salary (₹)
+Amit	HR	35000
+Sneha	Finance	42000
+Rahul	Marketing	38000
+Priya	HR	45000
+Karan	Sales	32000
+
+Assume Salary is in C2:C6.
+No.	Question	Excel Formula	Answer
+a	Total salary	=SUM(C2:C6)	₹1,92,000
+b	Average salary	=AVERAGE(C2:C6)	₹38,400
+c	Highest salary	=MAX(C2:C6)	₹45,000
+d	Lowest salary	=MIN(C2:C6)	₹32,000
+e	Round average to 2 decimals	=ROUND(AVERAGE(C2:C6),2)	₹38,400.00
+
+Q.2 Marketing Analytics – Product Sales Analysis
+Dataset
+Product	Sales Revenue (₹)	Units Sold
+Laptop	250000	10
+Mobile	300000	20
+Tablet	120000	12
+Printer	80000	8
+Headphones	50000	25
+
+Assume Sales Revenue is in B2:B6 and Units Sold is in C2:C6.
+No.	Question	Excel Formula	Answer
+a	Total sales revenue	=SUM(B2:B6)	₹8,00,000
+b	Average sales revenue	=AVERAGE(B2:B6)	₹1,60,000
+c	Laptop percentage contribution	=B2/SUM(B2:B6)*100	31.25%
+d	Highest sales revenue	=MAX(B2:B6)	₹3,00,000
+e	Total units sold	=SUM(C2:C6)	75
+
+Q.3 HR Analytics – Employee Performance Analysis
+Dataset
+Employee	Performance Score
+Rohan	85
+Pooja	72
+Neha	90
+Akash	65
+Meera	78
+
+Assume Performance Score is in B2:B6.
+No.	Question	Excel Formula	Answer
+a	Average performance score	=AVERAGE(B2:B6)	78
+b	Highest performance score	=MAX(B2:B6)	90
+c	Lowest performance score	=MIN(B2:B6)	65
+d	Rank of each employee	=RANK.EQ(B2,$B$2:$B$6,0)	See below
+e	Count employees scoring more than 75	=COUNTIF(B2:B6,">75")	3
+
+Employee Ranking
+Employee	Score	Rank
+Neha	90	1
+Rohan	85	2
+Meera	78	3
+Pooja	72	4
+Akash	65	5
+
+Enter the rank formula in C2 and drag down to C6.
+Q.4 Logical Functions – Employee Incentive Eligibility
+Dataset
+Employee	Target (₹)	Actual Sales (₹)
+Amit	50000	60000
+Sneha	60000	55000
+Rahul	40000	45000
+Priya	70000	75000
+Karan	50000	40000
+
+Assume:
+- Employee: A2:A6
+- Target: B2:B6
+- Actual Sales: C2:C6
+No.	Question	Excel Formula
+a	Display Achieved / Not Achieved	=IF(C2>=B2,"Achieved","Not Achieved")
+b	Use AND function	=AND(C2>50000,B2>=50000)
+c	Use OR function	=OR(C2>70000,B2=40000)
+d	Calculate 5% incentive	=IF(C2>=B2,C2*5%,0)
+e	Use IFERROR with division	=IFERROR(C2/B2,"Check Data")
+
+Final Output
+Employee	Achievement	AND	OR	Incentive (₹)	IFERROR Result
+Amit	Achieved	TRUE	FALSE	3000	1.20
+Sneha	Not Achieved	FALSE	FALSE	0	0.92
+Rahul	Achieved	FALSE	TRUE	2250	1.13
+Priya	Achieved	TRUE	TRUE	3750	1.07
+Karan	Not Achieved	FALSE	TRUE	0	0.80
+
+Note: Enter the formulas in row 2 and drag them down to row 6.
+Q.5 Regional Sales Visualisation
+Dataset
+Region	Sales (₹)
+Pune	250000
+Mumbai	350000
+Nashik	150000
+Nagpur	200000
+Kolhapur	100000
+
+Assume Region is in A2:A6 and Sales is in B2:B6.
+No.	Question	Answer / Steps
+a	Create a Bar Chart	Select A1:B6 → Insert → Bar Chart → Clustered Bar
+b	Add chart title	Regional Sales Analysis
+c	Display data labels	Click Chart → Chart Elements (+) → Data Labels
+d	Create a Pie Chart	Select A1:B6 → Insert → Pie Chart → 2-D Pie
+e	Identify highest sales region	Mumbai – ₹3,50,000
